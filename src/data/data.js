@@ -24,7 +24,7 @@ export const resumeData = {
         {
             company: "Spirit Data Solutions",
             role: "Frontend Developer",
-            period: "Mar — Present 2026",
+            period: "Feb — Nov 2026",
             achievements: [
                 "Designed and build the company website.",
                 "Build the QR base employee verification system and employee verification portal",
